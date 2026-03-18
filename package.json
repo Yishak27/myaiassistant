@@ -3,9 +3,9 @@
   "version": "3.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbo",
-    "build": "tsx lib/db/migrate && next build",
-    "start": "next start",
+    "dev": "node init && next dev --turbo",
+    "build": "node init && tsx lib/db/migrate && next build",
+    "start": "node init && next start",
     "lint": "ultracite check",
     "format": "ultracite fix",
     "db:generate": "drizzle-kit generate",
